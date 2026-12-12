@@ -5,6 +5,3 @@
 [submodule "genekitr"]
 	path = genekitr
 	url = https://github.com/ganglilab/genekitr
-[submodule "geneset"]
-	path = geneset
-	url = https://github.com/ganglilab/geneset
